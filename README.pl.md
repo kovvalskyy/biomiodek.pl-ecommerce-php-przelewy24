@@ -1,4 +1,4 @@
-# Biomiódek — sklep internetowy pasieki
+# Biomiodek — sklep internetowy pasieki
 
 [English](README.md)
 
