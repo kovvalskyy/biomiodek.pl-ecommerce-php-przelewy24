@@ -1,4 +1,4 @@
-# Biomiódek — online shop for an apiary
+# Biomiodek — online shop for an apiary
 
 [Polski](README.pl.md)
 
