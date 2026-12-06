@@ -10,7 +10,7 @@ Komercyjny sklep internetowy dla pasieki z Warmii i Mazur. Klienci mogą przegl�
 
 ## Zakres realizacji
 
-Sklep zaprojektowano i zbudowano od podstaw. Realizacja objęła interfejs klienta, backend, bazę danych, panel administracyjny oraz integracje płatności i dostaw. Wybrano hosting, skonfigurowano środowisko serwerowe i uruchomiono sklep pod docelową domeną.
+Realizację wykonano samodzielnie, od ustalenia wymagań z klientem po uruchomienie sklepu pod docelową domeną. Zakres obejmował projekt i budowę interfejsu klienta, backendu, bazy danych i panelu administracyjnego, integracje płatności i dostaw, a także wybór hostingu i konfigurację środowiska serwerowego.
 
 ## Zakupy i obsługa zamówień
 

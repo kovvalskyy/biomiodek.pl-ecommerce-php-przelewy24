@@ -10,7 +10,7 @@ A commercial online shop for an apiary in Poland's Warmia and Masuria region. Cu
 
 ## Project scope
 
-The shop was designed and built from scratch, including the storefront, backend, database, administration panel, and payment and shipping integrations. The work also included selecting the hosting provider, configuring the server environment, and launching the shop on its production domain.
+This was a solo project, from defining the requirements with the client to launching the shop on its production domain. The work included designing and building the storefront, backend, database, and administration panel, integrating payments and shipping, and selecting and configuring the hosting environment.
 
 ## Shopping and order management
 
